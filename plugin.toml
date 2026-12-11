@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "byparr"
 name        = "Byparr"
-version     = "0.19.0"
+version     = "0.19.1"
 description = "Gets past bot-protection on some indexers"
 without_it  = "Those indexers return nothing"
 upstream    = "https://github.com/ThePhaseless/Byparr"
